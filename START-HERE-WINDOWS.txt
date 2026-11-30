@@ -1,0 +1,19 @@
+SAATHI AI v3.0 — UPDATED PROJECT
+================================
+1. Stop the frontend and backend. Back up the complete existing project, especially
+   backend\.env and backend\saathi-demo.db. Keep those files private.
+2. Extract this ZIP into D:\ and merge SaathiAI_Action_Agent. Do not replace your .env.
+3. Keep your existing private SSH tunnel for Oracle Gemma on local port 11435.
+4. Backend terminal (PowerShell):
+   cd D:\SaathiAI_Action_Agent\backend
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+5. Frontend terminal:
+   cd D:\SaathiAI_Action_Agent\frontend
+   npm install
+   npm run build
+   npm run dev
+6. Open http://localhost:5173 (same browser and origin as before for old chat history).
+7. Enable device access on onboarding, then continue. Test Gujarati/Hindi/English.
+8. For mobile HTTPS, optional Oracle speech service, Docker and test checklist,
+   read docs\V3_UPGRADE.md. Never expose the unauthenticated backend or Ollama publicly.
